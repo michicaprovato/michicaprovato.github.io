@@ -1,0 +1,105 @@
+{
+ "meal": "Christmas dinner",
+ "date": "Friday, December 25, 2026",
+ "time": "",
+ "place": "The Provato Banquet Hall",
+ "courses": [
+  {
+   "id": "starters",
+   "name": "Starters",
+   "dishes": [
+    {
+     "id": "wbyp0wg",
+     "name": "Arancini",
+     "by": "Dino and Mich",
+     "note": ""
+    },
+    {
+     "id": "emj8h8f",
+     "name": "Smoked fish dip w rosemary crackers",
+     "by": "Dino and Mich",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "mains",
+   "name": "Mains",
+   "dishes": [
+    {
+     "id": "0zbsvqr",
+     "name": "Fish pasta",
+     "by": "Vanda and Mike",
+     "note": ""
+    },
+    {
+     "id": "6pdo6uj",
+     "name": "Shrimp, calamari, scallops",
+     "by": "Dino and Mich",
+     "note": ""
+    },
+    {
+     "id": "wlu7r26",
+     "name": "White fish",
+     "by": "Daniela and John",
+     "note": ""
+    },
+    {
+     "id": "2e3hhur",
+     "name": "Lobster tails",
+     "by": "Dino and Mich",
+     "note": ""
+    },
+    {
+     "id": "h3in0id",
+     "name": "Red sauce for pasta",
+     "by": "Nonna",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "sides",
+   "name": "Sides",
+   "dishes": [
+    {
+     "id": "7w8wc00",
+     "name": "Roasted potatoes",
+     "by": "Daniela and John",
+     "note": ""
+    },
+    {
+     "id": "mika745",
+     "name": "Seafood salad, broccoli, beets",
+     "by": "Nonna",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "desserts",
+   "name": "Desserts",
+   "dishes": [
+    {
+     "id": "kdp2hf1",
+     "name": "Apple pie",
+     "by": "Dino and Mich",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "drinks",
+   "name": "Drinks",
+   "dishes": [
+    {
+     "id": "hgfe65e",
+     "name": "Booze",
+     "by": "Vanda and Mike",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "notes": ""
+}

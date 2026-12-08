@@ -11,11 +11,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231d4a35'/%3E%3Ccircle cx='32' cy='38' r='16' fill='%23b5302a'/%3E%3Crect x='26' y='14' width='12' height='9' fill='%23e0b84e'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400&amp;family=Raleway:wght@400;500;600&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;display=swap">
-<!--
-  Static copy of the family Christmas menu. To change dishes, edit the
-  courses below (and the dish count in the header). Source design lives in
-  the christmas-2026 repo, menu/index.html.
--->
+<!-- Family Christmas menu. Dishes live in menu.json next to this file. The owner edits on the page by visiting #edit with a GitHub key. -->
 <style>
 /* Mallorca, Christmas edition: cream paper, pine ink, cranberry accents, gold hard-offset shadows, film grain. Square corners, hairline structure. */
 :root{
@@ -186,10 +182,118 @@ body{margin:0}
 .we{margin-top:40px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;border-top:1px solid var(--hairline-strong);border-bottom:1px solid var(--hairline-strong);padding-block:22px}
 .we .serif{font-size:24px;color:var(--ink)}
 
-.course .section-head{margin-bottom:12px}
+.ownerbar{margin-bottom:28px;padding:16px 18px;background:var(--card);border:1.5px dashed var(--ink)}
+.ownerbar #ownerOn{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between}
+.ownerbar #ownerOn[hidden],.ownerbar form[hidden]{display:none!important}
+.ownerbar form{max-width:520px}
 </style>
 </head>
 <body>
+<script type="application/json" id="menu-state">{
+ "meal": "Christmas dinner",
+ "date": "Friday, December 25, 2026",
+ "time": "",
+ "place": "The Provato Banquet Hall",
+ "courses": [
+  {
+   "id": "starters",
+   "name": "Starters",
+   "dishes": [
+    {
+     "id": "wbyp0wg",
+     "name": "Arancini",
+     "by": "Dino and Mich",
+     "note": ""
+    },
+    {
+     "id": "emj8h8f",
+     "name": "Smoked fish dip w rosemary crackers",
+     "by": "Dino and Mich",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "mains",
+   "name": "Mains",
+   "dishes": [
+    {
+     "id": "0zbsvqr",
+     "name": "Fish pasta",
+     "by": "Vanda and Mike",
+     "note": ""
+    },
+    {
+     "id": "6pdo6uj",
+     "name": "Shrimp, calamari, scallops",
+     "by": "Dino and Mich",
+     "note": ""
+    },
+    {
+     "id": "wlu7r26",
+     "name": "White fish",
+     "by": "Daniela and John",
+     "note": ""
+    },
+    {
+     "id": "2e3hhur",
+     "name": "Lobster tails",
+     "by": "Dino and Mich",
+     "note": ""
+    },
+    {
+     "id": "h3in0id",
+     "name": "Red sauce for pasta",
+     "by": "Nonna",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "sides",
+   "name": "Sides",
+   "dishes": [
+    {
+     "id": "7w8wc00",
+     "name": "Roasted potatoes",
+     "by": "Daniela and John",
+     "note": ""
+    },
+    {
+     "id": "mika745",
+     "name": "Seafood salad, broccoli, beets",
+     "by": "Nonna",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "desserts",
+   "name": "Desserts",
+   "dishes": [
+    {
+     "id": "kdp2hf1",
+     "name": "Apple pie",
+     "by": "Dino and Mich",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "drinks",
+   "name": "Drinks",
+   "dishes": [
+    {
+     "id": "hgfe65e",
+     "name": "Booze",
+     "by": "Vanda and Mike",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "notes": ""
+}</script>
 <header class="band pine">
   <div class="snow" aria-hidden="true"></div>
   <svg class="ornaments" viewBox="0 0 250 230" aria-hidden="true" focusable="false">
@@ -197,51 +301,173 @@ body{margin:0}
   <g class="sway b"><line x1="125" y1="0" x2="125" y2="140" stroke="currentColor" stroke-opacity=".55" stroke-width="1.5"/><rect x="117" y="136" width="16" height="11" fill="#d9b54a"/><circle cx="125" cy="182" r="35" fill="#fbf3e4"/><path d="M92 172h66M91 182h68M92 192h66" stroke="#b5302a" stroke-width="5"/><circle cx="112" cy="166" r="6" fill="#fff" fill-opacity=".6"/></g>
   <g class="sway c"><line x1="205" y1="0" x2="205" y2="62" stroke="currentColor" stroke-opacity=".55" stroke-width="1.5"/><rect x="199" y="58" width="12" height="9" fill="#d9b54a"/><circle cx="205" cy="88" r="22" fill="#c9a640"/><circle cx="197" cy="82" r="3" fill="#b5302a"/><circle cx="210" cy="92" r="3" fill="#b5302a"/><circle cx="203" cy="100" r="3" fill="#b5302a"/><circle cx="213" cy="78" r="3" fill="#b5302a"/><circle cx="198" cy="78" r="4" fill="#fff" fill-opacity=".4"/></g>
 </svg>
+
   <div class="wrap">
   <div class="topnav">
     <span class="wordmark">Christmas 2026</span>
     <nav aria-label="Christmas pages"><a href="./" aria-current="page">Christmas menu</a></nav>
   </div>
-  <section class="hero">
+
+    <section class="hero">
     <div>
-      <div class="eyebrow">the menu · 11 dishes</div>
-      <h1 class="display"><em>Come hungry</em>Christmas dinner</h1>
+      <div class="eyebrow">the menu · <span id="dishCount">0 dishes</span></div>
+      <h1 class="display"><em>Come hungry</em><span id="mealTitle">Christmas dinner</span></h1>
     </div>
-    <dl class="meta">
-      <div><dt>When</dt><dd>Friday, December 25, 2026</dd></div>
-      <div><dt>Where</dt><dd>The Provato Banquet Hall</dd></div>
-    </dl>
+    <dl class="meta" id="meta"></dl>
   </section>
   </div>
 </header>
-<main class="wrap">
-  <div class="courses">
-    <section class="course">
-      <div class="section-head"><h2>Starters</h2><span class="count">2</span></div>
-      <ul class="dishes"><li class="dish"><span class="name">Arancini</span><span class="by">Dino and Mich</span></li><li class="dish"><span class="name">Smoked fish dip w rosemary crackers</span><span class="by">Dino and Mich</span></li></ul>
-    </section>
-    <section class="course">
-      <div class="section-head"><h2>Mains</h2><span class="count">5</span></div>
-      <ul class="dishes"><li class="dish"><span class="name">Fish pasta</span><span class="by">Vanda and Mike</span></li><li class="dish"><span class="name">Shrimp, calamari, scallops</span><span class="by">Dino and Mich</span></li><li class="dish"><span class="name">White fish</span><span class="by">Daniela and John</span></li><li class="dish"><span class="name">Lobster tails</span><span class="by">Dino and Mich</span></li><li class="dish"><span class="name">Red sauce for pasta</span><span class="by">Nonna</span></li></ul>
-    </section>
-    <section class="course">
-      <div class="section-head"><h2>Sides</h2><span class="count">2</span></div>
-      <ul class="dishes"><li class="dish"><span class="name">Roasted potatoes</span><span class="by">Daniela and John</span></li><li class="dish"><span class="name">Seafood salad, broccoli, beets</span><span class="by">Nonna</span></li></ul>
-    </section>
-    <section class="course">
-      <div class="section-head"><h2>Desserts</h2><span class="count">1</span></div>
-      <ul class="dishes"><li class="dish"><span class="name">Apple pie</span><span class="by">Dino and Mich</span></li></ul>
-    </section>
-    <section class="course">
-      <div class="section-head"><h2>Drinks</h2><span class="count">1</span></div>
-      <ul class="dishes"><li class="dish"><span class="name">Booze</span><span class="by">Vanda and Mike</span></li></ul>
-    </section>
+<div class="wrap">
+
+  <div class="ownerbar" id="ownerBar" hidden>
+    <div id="ownerOn" hidden><span class="caption">You are editing. Tap a course, the details or the notes to change them.</span> <button class="btn small ghost" type="button" id="signOut">Stop editing on this device</button></div>
+    <form id="ownerForm" hidden>
+      <div class="caption" style="margin-bottom:8px">Owner editing</div>
+      <p style="margin:0 0 10px">Paste your editing key to add, edit and remove dishes from this device. Everyone else only sees the menu.</p>
+      <label class="lbl" for="fKey">Editing key</label>
+      <input id="fKey" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_...">
+      <div class="row-actions"><button class="btn small solid" type="submit">Start editing</button><a class="btn small ghost" href="./" style="text-decoration:none">Cancel</a></div>
+      <p class="caption" style="margin:12px 0 0">No key yet? <a href="https://github.com/settings/personal-access-tokens/new?name=Christmas%20menu&amp;description=Lets%20the%20Christmas%20menu%20page%20save%20dishes&amp;expires_in=60&amp;contents=write" target="_blank" rel="noopener">Make one on GitHub</a></p>
+    </form>
   </div>
-  <section class="notes">
+
+  <form class="panel-edit" id="detailsEdit" hidden="">
+    <div class="caption" style="grid-column:1/-1">Dinner details</div>
+    <div><label class="lbl" for="fMeal">Meal</label><input id="fMeal" maxlength="60"></div>
+    <div><label class="lbl" for="fDate">Date</label><input id="fDate" maxlength="60"></div>
+    <div><label class="lbl" for="fTime">Time</label><input id="fTime" maxlength="40" placeholder="5:00 pm"></div>
+    <div><label class="lbl" for="fPlace">Where</label><input id="fPlace" maxlength="80" placeholder="Our place"></div>
+    <div class="row-actions" style="grid-column:1/-1"><button class="btn small solid" type="submit">Save</button><button class="btn small ghost" type="button" id="detailsCancel">Cancel</button></div>
+  </form>
+
+  <div class="courses" id="courses"></div>
+
+  <section class="notes" id="notesBox">
     <div class="eyebrow">notes for everyone</div>
-    <p>Nothing yet. Check back closer to the day.</p>
+    <p id="notesText"></p>
+    <div class="addrow onband" id="notesHint" hidden=""><span class="plus" aria-hidden="true">+</span><span>Add or edit notes</span></div>
+    <form id="notesEdit" hidden="">
+      <label class="lbl" for="fNotes" style="color:var(--on-band-soft);margin-top:14px">Timing, parking, anything people should know</label>
+      <textarea id="fNotes" rows="4" maxlength="800"></textarea>
+      <div class="row-actions"><button class="btn small" type="submit" style="border-color:var(--on-band);color:var(--on-band)">Save</button><button class="btn small ghost" type="button" id="notesCancel" style="color:var(--on-band)">Cancel</button></div>
+    </form>
   </section>
-</main>
+
+</div>
 <footer class="foot"><div class="wrap"><span class="caption">Christmas 2026 · the menu</span></div></footer>
+<div class="toast" id="toast" hidden=""></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const PEOPLE=["Dino and Mich","Vanda and Mike","Daniela and John","Bianca and Michael","Felicia","Zia Anna and Zio Marcello","Nonna"];
+let st; try{st=JSON.parse($("menu-state").textContent)}catch(e){st={meal:"Christmas dinner",date:"",time:"",place:"",courses:[],notes:""}}
+let editDish=null, canWrite=false, api=null, openCourse=null, draft=null, editingDetails=false, editingNotes=false, saving=false;
+function toast(t){const e=$("toast");e.textContent=t;e.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>e.hidden=true,2400)}
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+function uid(){return Math.random().toString(36).slice(2,9)}
+const clone=o=>JSON.parse(JSON.stringify(o));
+const dirty=()=>!!(openCourse&&draft&&JSON.stringify(draft)!==JSON.stringify(st.courses.find(c=>c.id===openCourse)))||editingDetails||editingNotes;
+function makeEditable(node,label,open){node.classList.add("editable");node.tabIndex=0;node.setAttribute("role","button");node.setAttribute("aria-label",label);
+  node.onclick=e=>{if(e.target.closest("a"))return;open()};node.onkeydown=e=>{if(e.target===node&&(e.key==="Enter"||e.key===" ")){e.preventDefault();open()}}}
+function clearEditable(node){node.classList.remove("editable");node.removeAttribute("tabindex");node.removeAttribute("role");node.removeAttribute("aria-label");node.onclick=null;node.onkeydown=null}
+function render(){
+  const total=st.courses.reduce((n,c)=>n+c.dishes.length,0);
+  $("dishCount").textContent=total+(total===1?" dish":" dishes");
+  $("mealTitle").textContent=st.meal||"Christmas dinner";
+  const meta=$("meta"); meta.replaceChildren();
+  [["When",[st.date,st.time].filter(Boolean).join(" · ")||"To be decided"],["Where",st.place||"To be decided"]].forEach(([k,v])=>{const d=el("div");d.append(el("dt",null,k),el("dd",null,v));meta.append(d)});
+  if(canWrite&&!editingDetails){const h=el("div","metahint");const pl=el("span","plus","+");pl.setAttribute("aria-hidden","true");h.append(pl,el("span",null,"Edit date, time and place"));meta.append(h)}
+  if(canWrite&&!editingDetails)makeEditable(meta,"Edit dinner details",()=>{editingDetails=true;_openDetails();render();$("fMeal").focus()});else clearEditable(meta);
+  $("detailsEdit").hidden=!editingDetails;
+  const wrap=$("courses"); wrap.replaceChildren();
+  st.courses.forEach(c=>{
+    const isOpen=openCourse===c.id, data=isOpen?draft:c;
+    const sec=el("section","course"+(isOpen?" open":""));
+    const head=el("div","section-head"); head.append(el("h2",null,c.name));
+    const right=el("span",null);
+    right.append(el("span","count",data.dishes.length?String(data.dishes.length):""));
+    head.append(right); sec.append(head);
+    if(!data.dishes.length)sec.append(el("p","none",isOpen?"Nothing here yet. Add the first dish below.":"Still being planned."));
+    else{const ul=el("ul","dishes");
+      data.dishes.forEach(d=>{const li=el("li","dish");li.append(el("span","name",d.name));
+        if(isOpen&&editDish===d.id){li.replaceChildren();li.className="dish editing";const q="e-"+d.id+"-";
+          const mk=(lab,node,id)=>{const w=el("div","full");const l=el("label","lbl",lab);l.htmlFor=id;node.id=id;w.append(l,node);return w};
+          const en=el("input");en.value=d.name;en.maxLength=80;const es=el("select");es.append(new Option("Not decided",""));PEOPLE.forEach(x=>es.append(new Option(x,x)));if(d.by&&!PEOPLE.includes(d.by))es.append(new Option(d.by,d.by));es.value=d.by||"";
+          const eo=el("input");eo.value=d.note||"";eo.maxLength=140;eo.placeholder="Optional";
+          const ea=el("div","row-actions full");const ok=el("button","btn small","Done");ok.type="button";ok.onclick=()=>{const nm=en.value.trim();if(!nm){en.focus();return}Object.assign(d,{name:nm,by:es.value,note:eo.value.trim()});editDish=null;render()};
+          const del=el("button","btn small ghost","Remove");del.type="button";del.onclick=()=>{draft.dishes=draft.dishes.filter(x=>x.id!==d.id);editDish=null;render()};
+          const cx=el("button","btn small ghost","Cancel");cx.type="button";cx.onclick=()=>{editDish=null;render()};
+          ea.append(ok,cx,del);li.append(mk("Dish",en,q+"n"),mk("Who is bringing it",es,q+"b"),mk("Note",eo,q+"o"),ea);ul.append(li);return}
+        if(isOpen){const b=el("button","btn small ghost rm","Edit");b.type="button";b.setAttribute("aria-label","Edit "+d.name);b.onclick=()=>{editDish=d.id;render();const x=document.getElementById("e-"+d.id+"-n");if(x)x.focus()};li.append(b);if(d.by)li.append(el("span","note",d.by))}
+        else li.append(el("span","by",d.by||""));
+        if(d.note)li.append(el("span","note",d.note));
+        ul.append(li)});
+      sec.append(ul)}
+    if(isOpen){
+      const f=el("form","addform"); const p="f-"+c.id+"-";
+      const d1=el("div","full");const l1=el("label","lbl","Dish");l1.htmlFor=p+"n";const n=el("input");n.id=p+"n";n.maxLength=80;n.placeholder="e.g. Lasagna";d1.append(l1,n);
+      const d2=el("div","full");const l2=el("label","lbl","Who is bringing it");l2.htmlFor=p+"b";const sel=el("select");sel.id=p+"b";sel.append(new Option("Not decided",""));PEOPLE.forEach(x=>sel.append(new Option(x,x)));d2.append(l2,sel);
+      const d3=el("div","full");const l3=el("label","lbl","Note");l3.htmlFor=p+"o";const o=el("input");o.id=p+"o";o.maxLength=140;o.placeholder="Optional";d3.append(l3,o);
+      const d4=el("div","full");const add=el("button","btn small","Add dish");add.type="submit";d4.append(add);
+      f.append(d1,d2,d3,d4);
+      f.onsubmit=e=>{e.preventDefault();const name=n.value.trim();if(!name){n.focus();return}draft.dishes.push({id:uid(),name,by:sel.value,note:o.value.trim()});render();const nn=$(p+"n");if(nn)nn.focus()};
+      sec.append(f);
+      const act=el("div","row-actions");const sv=el("button","btn small solid",saving?"Saving...":"Save "+c.name.toLowerCase());sv.type="button";sv.disabled=saving;
+      sv.onclick=()=>{const pending=n.value.trim();if(pending)draft.dishes.push({id:uid(),name:pending,by:sel.value,note:o.value.trim()});
+        const next=clone(st);next.courses=next.courses.map(x=>x.id===c.id?draft:x);commit(next,()=>{openCourse=null;draft=null;editDish=null})};
+      const cn=el("button","btn small ghost","Cancel");cn.type="button";cn.onclick=()=>{openCourse=null;draft=null;editDish=null;render()};
+      act.append(sv,cn);sec.append(act);
+    } else if(canWrite){const ar=el("div","addrow");const pl=el("span","plus","+");pl.setAttribute("aria-hidden","true");ar.append(pl,el("span",null,data.dishes.length?"Add or edit dishes":"Add a dish"));sec.append(ar);makeEditable(sec,"Edit "+c.name,()=>{if(openCourse&&dirty()&&openCourse!==c.id){toast("Save or cancel the course you are editing first");return}openCourse=c.id;draft=clone(c);editDish=null;render();const nn=$("f-"+c.id+"-n");if(nn)nn.focus()})}
+    wrap.append(sec);
+  });
+  const nb=$("notesBox");
+  $("notesText").textContent=st.notes||(canWrite?"Nothing yet.":"Nothing yet. Check back closer to the day.");
+  $("notesText").hidden=editingNotes; $("notesEdit").hidden=!editingNotes;
+  const nh=$("notesHint");if(nh)nh.hidden=!(canWrite&&!editingNotes);
+  if(canWrite&&!editingNotes)makeEditable(nb,"Edit notes",()=>{editingNotes=true;render();$("fNotes").value=st.notes||"";$("fNotes").focus()});else clearEditable(nb);
+}
+
+/* Saving: the owner keeps a GitHub key on their own device. Saves rewrite menu.json in the website repo. */
+const REPO="michicaprovato/michicaprovato.github.io", PATH="christmas-menu/menu.json", KEY="xmas-menu-key";
+const API="https://api.github.com/repos/"+REPO+"/contents/"+PATH;
+let token=localStorage.getItem(KEY)||"", sha=null;
+const enc=s=>{const b=new TextEncoder().encode(s);let o="";for(let i=0;i<b.length;i++)o+=String.fromCharCode(b[i]);return btoa(o)};
+const dec=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g,"")),c=>c.charCodeAt(0)));
+async function gh(url,opt={}){const r=await fetch(url,Object.assign({cache:"no-store"},opt,{headers:Object.assign({"Accept":"application/vnd.github+json","Authorization":"Bearer "+token},opt.headers||{})}));
+  if(!r.ok){const e=new Error("gh "+r.status);e.status=r.status;throw e}return r.json()}
+async function loadOwner(){const j=await gh(API+"?ref=main");sha=j.sha;st=JSON.parse(dec(j.content))}
+async function commit(next,done){
+  if(!token){toast("Saving is not available in this view");return}
+  saving=true;render();
+  try{
+    if(!sha)await loadOwner();
+    const j=await gh(API,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:"Update Christmas menu",content:enc(JSON.stringify(next,null,1)+"\n"),sha,branch:"main"})});
+    sha=j.content.sha;st=next;done&&done();toast("Saved. Everyone sees it in about a minute.");
+  }catch(e){
+    if(e.status===401||e.status===403){toast("Your editing key stopped working. Add it again.");signOut(true)}
+    else if(e.status===409||e.status===422){toast("The menu changed somewhere else. Loading the latest.");try{await loadOwner()}catch(_){}openCourse=null;draft=null;editingDetails=false;editingNotes=false}
+    else toast("That did not save. Try again.")}
+  finally{saving=false;render()}
+}
+function showOwner(){const want=location.hash==="#edit";$("ownerBar").hidden=!(token||want);$("ownerOn").hidden=!token;$("ownerForm").hidden=!!token||!want}
+function signOut(keepForm){localStorage.removeItem(KEY);token="";sha=null;canWrite=false;openCourse=null;draft=null;editingDetails=false;editingNotes=false;if(!keepForm&&location.hash)history.replaceState(null,"",location.pathname);showOwner();render()}
+$("signOut").onclick=()=>signOut(false);
+$("ownerForm").addEventListener("submit",async e=>{e.preventDefault();const k=$("fKey").value.trim();if(!k){$("fKey").focus();return}
+  token=k;try{const r=await gh("https://api.github.com/repos/"+REPO);if(!(r.permissions&&r.permissions.push))throw Object.assign(new Error("no push"),{status:403});
+    await loadOwner();localStorage.setItem(KEY,token);canWrite=true;$("fKey").value="";history.replaceState(null,"",location.pathname);showOwner();render();toast("You can edit now")}
+  catch(err){token="";toast(err.status===401?"That key did not work. Check it and try again.":err.status===403||err.status===404?"That key cannot change this website. Give it access to the website repository.":"Could not check the key. Try again.")}});
+$("detailsEdit").addEventListener("submit",e=>{e.preventDefault();const next=clone(st);next.meal=$("fMeal").value.trim()||"Christmas dinner";next.date=$("fDate").value.trim();next.time=$("fTime").value.trim();next.place=$("fPlace").value.trim();commit(next,()=>{editingDetails=false})});
+$("detailsCancel").onclick=()=>{editingDetails=false;render()};
+function _openDetails(){$("fMeal").value=st.meal||"";$("fDate").value=st.date||"";$("fTime").value=st.time||"";$("fPlace").value=st.place||""}
+$("notesEdit").addEventListener("submit",e=>{e.preventDefault();const next=clone(st);next.notes=$("fNotes").value.trim();commit(next,()=>{editingNotes=false})});
+$("notesCancel").onclick=e=>{e.stopPropagation();editingNotes=false;render()};
+window.addEventListener("beforeunload",e=>{if(!saving&&dirty()){e.preventDefault();e.returnValue=""}});
+window.addEventListener("hashchange",showOwner);
+showOwner();render();
+(async()=>{
+  if(token){try{await loadOwner();canWrite=true}catch(e){if(e.status===401||e.status===403){toast("Your editing key stopped working. Add it again.");signOut(true);location.hash="edit";showOwner()}}render();return}
+  try{const r=await fetch("menu.json?v="+Date.now(),{cache:"no-store"});if(r.ok){st=await r.json();render()}}catch(e){}
+})();
+</script>
 </body>
 </html>
